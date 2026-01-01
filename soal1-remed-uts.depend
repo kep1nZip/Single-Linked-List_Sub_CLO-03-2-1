@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1767241380 source:c:\soal1-remed-uts\sll.cpp
+	"SLL.h"
+	<iostream>
+
+1767241297 c:\soal1-remed-uts\sll.h
+	<string>
+
+1767241373 source:c:\soal1-remed-uts\main.cpp
+	"SLL.h"
+	<iostream>
+
